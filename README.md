@@ -19,7 +19,7 @@ Open-source project for **MotionPhoto** on rooted **Samsung** devices powered by
 
 ## Tested Devices
 
-- **Samsung Galaxy A15 4G (`SM-A155F`)** — MediaTek Helio G99, One UI 8.5 / 9, KernelSU
+- **Samsung Galaxy A15 4G (`SM-A155F`)** — MediaTek Helio G99, One UI 8.5, KernelSU
 
 ## Features
 
