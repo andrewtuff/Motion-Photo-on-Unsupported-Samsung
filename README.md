@@ -1,0 +1,1 @@
+# Motion-Photo-on-Unsupported-Samsung
