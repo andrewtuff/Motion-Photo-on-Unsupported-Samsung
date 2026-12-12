@@ -8,7 +8,7 @@
 
 Open-source project for **MotionPhoto** on rooted **Samsung** devices powered by **MediaTek** processors running **One UI 8.5** or **One UI 9**.
 
-> **Important Compatibility Notice:** This project is built specifically for **MediaTek-powered Samsung devices**. Other CPU architectures/vendors (such as Qualcomm Snapdragon, Exynos, or Tensor) are **not supported** and will not work.
+> **Important Compatibility Notice:** This project is built specifically for **MediaTek-powered Samsung devices**. Other CPU architectures/vendors (such as Qualcomm Snapdragon, Exynos) are **not supported** and will not work.
 
 ## Requirements
 
