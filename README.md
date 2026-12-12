@@ -32,5 +32,5 @@ Open-source project for **MotionPhoto** on rooted **Samsung** devices powered by
 1. Ensure your Samsung MediaTek device is running **One UI 8.5** or **One UI 9** and is rooted with **KernelSU**.
 2. Clone this repository or download the latest release package:
    ```bash
-   git clone [https://github.com/andrewtuff/MotionPhoto.git](https://github.com/andrewtuff/MotionPhoto.git)
-   cd MotionPhoto
+   git clone https://github.com/andrewtuff/Motion-Photo-on-Unsupported-Samsung.git
+cd Motion-Photo-on-Unsupported-Samsung
